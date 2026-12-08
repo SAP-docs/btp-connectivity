@@ -479,7 +479,7 @@ False
 </td>
 <td valign="top">
 
-The UNIX socket path to the ZTIS Spire Agent. For more information, see [ZTIS documentation](https://pages.github.tools.sap/pse/pse-docs/docs/identity-k8s/how-to-guides/ztis-spire-agent-helm-chart/).
+The UNIX socket path to the ZTIS Spire Agent.
 
 </td>
 <td valign="top">
